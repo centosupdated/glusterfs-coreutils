@@ -2,7 +2,7 @@
 Summary:          Core Utilities for the Gluster Distributed File System
 Name:             glusterfs-coreutils
 Version:          0.3.1
-Release:          1%{?dist}
+Release:          2%{?dist}
 License:          GPLv3
 Group:            System Environment/Base
 URL:              https://github.com/gluster/glusterfs-coreutils
@@ -28,8 +28,7 @@ stat, rm and tail that are implemented specifically using the GlusterFS API.
 %setup -q -n %{name}-1b5a326
 
 %build
-sed -i 's|m4_esyscmd.*|0.3.1,|' configure.ac
-./autogen.sh && %configure
+%configure
 make
 
 %install
@@ -41,6 +40,9 @@ make
 %{_mandir}/man1/*
 
 %changelog
+* Tue Mar 31 2020  Kaleb S. KEITHLEY <kkeithle[at]redhat.com> - 0.3.1-2
+- 0.3.1 again
+
 * Mon Mar 30 2020  Kaleb S. KEITHLEY <kkeithle[at]redhat.com> - 0.3.1-1
 - 0.3.1 
 
