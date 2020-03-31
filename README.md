@@ -30,7 +30,11 @@ that will build on CentOS, you must do the following:
 * ./autogen.sh
 * rm -rf gnulib tests autogen.sh autom4te.cache bootstrap.sh run-tests.sh .git*
 * cd ..
-* tar czf glusterfs-coreutils-$commit.tar.gz glusterfs-coreutils-$commit
+* tar czf glusterfs-coreutils-$commit.$dist.tar.gz glusterfs-coreutils-$commit
+
+N.B. the `rm -rf ...; cd ..; tar czf ...` is approx equivalent to
+running `./configure; make dist` but that will create
+glusterfs-coreutils-v0.3.1.tar.gz and require tweaking the .spec file
 
 Use glusterfs-coreutils-$commit.tar.gz as the Source0
 
@@ -42,10 +46,10 @@ the tarfile as a binary.
 E.g. build the src.rpm with:
     $ rpmbuild -bs \
                --define "_sourcedir $PWD/SOURCES" --define "_srcrpmdir $PWD" \
-               --define "dist .el7" SPECS/glusterfs-coreutils.spec
+               --define "dist .el8" SPECS/glusterfs-coreutils.spec
 
 To build:
 
-    $ cbs build [--scratch] storage7-gluster-7-el7 glusterfs-coreutils-0.3.1-1.el7.src.rpm
+    $ cbs build [--scratch] storage8-gluster-7-el8 glusterfs-coreutils-0.3.1-1.el8.src.rpm
 
 
