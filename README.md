@@ -50,6 +50,6 @@ E.g. build the src.rpm with:
 
 To build:
 
-    $ cbs build [--scratch] storage8-gluster-7-el8 glusterfs-coreutils-0.3.1-1.el8.src.rpm
+    $ cbs build [--scratch] storage8-gluster-6-el8 glusterfs-coreutils-0.3.1-1.el8.src.rpm
 
 

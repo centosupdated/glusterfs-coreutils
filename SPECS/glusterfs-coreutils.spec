@@ -2,7 +2,7 @@
 Summary:          Core Utilities for the Gluster Distributed File System
 Name:             glusterfs-coreutils
 Version:          0.3.1
-Release:          2%{?dist}
+Release:          3%{?dist}
 License:          GPLv3
 Group:            System Environment/Base
 URL:              https://github.com/gluster/glusterfs-coreutils
@@ -13,10 +13,10 @@ Source0:          glusterfs-coreutils-1b5a326%{dist}.tar.gz
 
 Provides:         bundled(gnulib)
 
-Requires:         glusterfs-api >= 7.0
+Requires:         glusterfs-api >= 6.0
 
 BuildRequires:    gcc make libtool
-BuildRequires:    glusterfs-api-devel >= 7.0
+BuildRequires:    glusterfs-api-devel >= 6.0
 BuildRequires:    help2man >= 1.36
 BuildRequires:    readline-devel
 
@@ -40,6 +40,9 @@ make
 %{_mandir}/man1/*
 
 %changelog
+* Tue Mar 31 2020  Kaleb S. KEITHLEY <kkeithle[at]redhat.com> - 0.3.1-3
+- 0.3.1 again
+
 * Tue Mar 31 2020  Kaleb S. KEITHLEY <kkeithle[at]redhat.com> - 0.3.1-2
 - 0.3.1 
 
