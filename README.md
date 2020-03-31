@@ -46,6 +46,6 @@ E.g. build the src.rpm with:
 
 To build:
 
-    $ cbs build [--scratch] storage7-gluster-7-el7 glusterfs-coreutils-0.3.1-1.el7.src.rpm
+    $ cbs build [--scratch] storage7-gluster-6-el7 glusterfs-coreutils-0.3.1-1.el7.src.rpm
 
 

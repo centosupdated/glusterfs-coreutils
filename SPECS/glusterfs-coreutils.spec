@@ -13,10 +13,10 @@ Source0:          glusterfs-coreutils-1b5a326%{dist}.tar.gz
 
 Provides:         bundled(gnulib)
 
-Requires:         glusterfs-api >= 7.0
+Requires:         glusterfs-api >= 6.0
 
 BuildRequires:    gcc make libtool
-BuildRequires:    glusterfs-api-devel >= 7.0
+BuildRequires:    glusterfs-api-devel >= 6.0
 BuildRequires:    help2man >= 1.36
 BuildRequires:    readline-devel
 
