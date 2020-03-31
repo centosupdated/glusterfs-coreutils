@@ -2,7 +2,7 @@
 Summary:          Core Utilities for the Gluster Distributed File System
 Name:             glusterfs-coreutils
 Version:          0.3.1
-Release:          2%{?dist}
+Release:          3%{?dist}
 License:          GPLv3
 Group:            System Environment/Base
 URL:              https://github.com/gluster/glusterfs-coreutils
@@ -40,6 +40,9 @@ make
 %{_mandir}/man1/*
 
 %changelog
+* Tue Mar 31 2020  Kaleb S. KEITHLEY <kkeithle[at]redhat.com> - 0.3.1-3
+- 0.3.1 again and again
+
 * Tue Mar 31 2020  Kaleb S. KEITHLEY <kkeithle[at]redhat.com> - 0.3.1-2
 - 0.3.1 again
 
