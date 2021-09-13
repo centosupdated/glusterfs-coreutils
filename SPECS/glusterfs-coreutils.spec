@@ -9,14 +9,12 @@ URL:              https://github.com/gluster/glusterfs-coreutils
 # The source for this package was created from upstream source using the
 # following command:
 #       make dist
-Source0:          glusterfs-coreutils-1b5a326%{dist}.tar.gz
+Source0:          glusterfs-coreutils-1b5a326.tar.gz
 
 Provides:         bundled(gnulib)
 
-Requires:         glusterfs-api >= 7.0
-
 BuildRequires:    gcc make libtool
-BuildRequires:    glusterfs-api-devel >= 7.0
+BuildRequires:    glusterfs-api-devel >= 9.0
 BuildRequires:    help2man >= 1.36
 BuildRequires:    readline-devel
 

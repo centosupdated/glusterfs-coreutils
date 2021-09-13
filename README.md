@@ -46,10 +46,10 @@ the tarfile as a binary.
 E.g. build the src.rpm with:
     $ rpmbuild -bs \
                --define "_sourcedir $PWD/SOURCES" --define "_srcrpmdir $PWD" \
-               --define "dist .el8" SPECS/glusterfs-coreutils.spec
+               --define "dist .el9s" SPECS/glusterfs-coreutils.spec
 
 To build:
 
-    $ cbs build [--scratch] storage8-gluster-7-el8 glusterfs-coreutils-0.3.1-1.el8.src.rpm
+    $ cbs build [--scratch] storage9s-gluster-9-el9s glusterfs-coreutils-0.3.1-1.el9s.src.rpm
 
 
